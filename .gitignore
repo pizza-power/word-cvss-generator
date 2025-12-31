@@ -1,0 +1,12 @@
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.office-addin-dev-certs/
+.env
+.env.local
+*.tmp
+

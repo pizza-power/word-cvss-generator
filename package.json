@@ -1,0 +1,26 @@
+{
+  "name": "word-cvss-generator",
+  "version": "1.0.0",
+  "description": "CVSS v3.1 Calculator Office.js Add-in for Microsoft Word",
+  "main": "index.js",
+  "scripts": {
+    "start": "office-addin-dev-certs install --machine && office-addin-dev-certs verify && http-server -c-1 -p 3000 --ssl --cert ~/.office-addin-dev-certs/localhost.crt --key ~/.office-addin-dev-certs/localhost.key",
+    "validate": "office-addin-manifest validate manifest.xml",
+    "stop": "echo 'Stop the http-server process manually'"
+  },
+  "keywords": [
+    "office-addin",
+    "cvss",
+    "word",
+    "pentest"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "office-addin-dev-certs": "^1.11.3",
+    "office-addin-manifest": "^1.12.2"
+  }
+}
+
